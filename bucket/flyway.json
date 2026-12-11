@@ -1,15 +1,15 @@
 {
-    "version": "13.13.0",
+    "version": "13.14.0",
     "description": "Database migration tool that favors simplicity and convention over configuration.",
     "homepage": "https://flywaydb.org/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://download.red-gate.com/maven/release/com/redgate/flyway/flyway-commandline/13.13.0/flyway-commandline-13.13.0-windows-x64.zip",
-            "hash": "sha1:9c9a487fc1e5813bd31d69689c7eeab50a584250"
+            "url": "https://download.red-gate.com/maven/release/com/redgate/flyway/flyway-commandline/13.14.0/flyway-commandline-13.14.0-windows-x64.zip",
+            "hash": "sha1:59f52a98994e9a9cd5253fdf4731f269f434ba4e"
         }
     },
-    "extract_dir": "flyway-13.13.0",
+    "extract_dir": "flyway-13.14.0",
     "bin": "flyway.cmd",
     "persist": [
         "conf",
